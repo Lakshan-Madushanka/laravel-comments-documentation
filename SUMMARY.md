@@ -46,6 +46,20 @@
 * [🛠️ Customization](advance/customization.md)
 * [🕵️ Testing](advance/testing.md)
 
+## Backend
+
+* [Backend Overview](backend/README.md)
+* [Actions](backend/actions.md)
+* [Queries](backend/queries.md)
+* [Traits](backend/traits.md)
+* [Models](backend/models.md)
+* [Builders](backend/builders.md)
+* [Events](backend/events.md)
+* [Data & Enums](backend/data-enums.md)
+* [Contracts & Policies](backend/contracts-policies.md)
+* [Reactions & Secure Guest Mode](backend/reactions.md)
+* [Utilities & Exceptions](backend/utilities.md)
+
 ***
 
 * [🛣️ Roadmap](roadmap.md)

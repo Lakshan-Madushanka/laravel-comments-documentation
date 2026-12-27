@@ -1,0 +1,16 @@
+{
+    "generator": "lakm/commenter-docs",
+    "files": [
+        "README.md",
+        "actions.md",
+        "builders.md",
+        "contracts-policies.md",
+        "data-enums.md",
+        "events.md",
+        "models.md",
+        "queries.md",
+        "reactions.md",
+        "traits.md",
+        "utilities.md"
+    ]
+}
