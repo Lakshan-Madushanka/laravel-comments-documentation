@@ -25,13 +25,13 @@ layout:
 
 ### Customize Views
 
-You can customize all the views by publishing them using the following command.&#x20;
+You can customize all the views by publishing them using the following command.
 
 ```bash
 php artisan vendor:publish --tag=commenter-views
 ```
 
-This will publish the package views into  `resources/views/vendor/commenter` path.
+This will publish the package views into `resources/views/vendor/commenter` path.
 
 ```
 resources
@@ -44,7 +44,7 @@ resources
 This will duplicate the commenter styles in your project stylesheet (`app.css`), resulting in a slightly heavier stylesheet. If you need clean assets, refer to the following steps.
 {% endhint %}
 
-### Building assets from scratch&#x20;
+### Building assets from scratch
 
 {% hint style="info" %}
 This approach can be cumbersome. If you only plan to modify the Blade templates without touching the commenter scripts (_vanilla.js_), you can limit your changes to the [views](customization.md#customize-views).
@@ -144,7 +144,7 @@ export default {
 
 You can now make any changes to the commenter and build the assets. You may also publish the views as described in the [customize views](customization.md#customize-views) section.
 
-#### Step - 5&#x20;
+#### Step - 6
 
 Install npm dependencies and build assets.
 

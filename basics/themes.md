@@ -25,8 +25,8 @@ layout:
 
 Package provides 3 themes currently.
 
-* default - classic theme&#x20;
-* github - github style&#x20;
+* default - classic theme
+* github - github style
 * modern - Elegant interfaces designed to align with modern aesthetics.
 
 You can change the theme using `theme` key in the config file.
@@ -72,19 +72,6 @@ return [
 
 ]
 ```
-
-{% hint style="success" %}
-If you change hover colors, you must add the corresponding colors to the **safelist** in the **Tailwind** config.
-
-```
-safelist: [
-    "hover:bg-[rgb(229,231,235)]!",
-    "hover:bg-[rgb(229,231,235)]",
-    "hover:bg-[#0707a5]!",
-    "hover:bg-[#0707a5]",
-],
-```
-{% endhint %}
 
 ### Default
 
