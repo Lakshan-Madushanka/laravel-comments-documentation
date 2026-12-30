@@ -95,12 +95,35 @@ Because of this, changing a theme file changes only that visual part across the 
 
 ### Override a built-in theme
 
-To override styles for an existing theme, copy its definition file from the package into your application:
+To override styles for an existing theme, publish its definition file using the Artisan command:
+
+```bash
+php artisan commenter:publish-theme modern
+```
+
+This copies the theme file to:
 
 ```
-vendor/lakm/laravel-comments/resources/themes/modern.php
-        ↓ copy to
 resources/themes/commenter/modern.php
+```
+
+You can also run the command interactively to choose a theme, publish all bundled themes, or overwrite existing published theme files:
+
+```bash
+# Choose a theme interactively
+php artisan commenter:publish-theme
+
+# Publish all bundled themes
+php artisan commenter:publish-theme --all
+
+# Overwrite an existing published theme file
+php artisan commenter:publish-theme modern --force
+```
+
+Alternatively, you can publish all bundled themes with Laravel's `vendor:publish` command:
+
+```bash
+php artisan vendor:publish --tag=commenter-themes
 ```
 
 Then edit the class strings you want to change:
@@ -138,7 +161,7 @@ If no matching theme file is found, Commenter falls back to the `default` theme.
 
 ### Create a custom theme
 
-You can create a completely new theme by copying a built-in theme file and giving it a new name:
+You can create a completely new theme by publishing a built-in theme (for example, `php artisan commenter:publish-theme modern`) and renaming the file:
 
 ```
 resources/themes/commenter/mytheme.php
